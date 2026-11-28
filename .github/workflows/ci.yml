@@ -49,3 +49,6 @@ jobs:
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: make integration-test
+
+      - name: Test film logging skill
+        run: make skill-test

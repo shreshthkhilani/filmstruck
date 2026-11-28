@@ -48,7 +48,8 @@ dotnet tool install --global --add-source ./nupkg FilmStruck.Cli
 
 ```bash
 make build      # Build the CLI
-make test       # Run integration tests
+make test       # Run unit, integration, and skill tests
+make skill-test # Test the logging skill launcher and offline scratch workflow
 make clean      # Clean build artifacts
 make reinstall  # Reinstall CLI globally
 make release VERSION=1.3.0  # Prepare a new release
@@ -157,6 +158,13 @@ Tests requiring TMDB API access are skipped if `TMDB_API_KEY` is not set. To run
 export TMDB_API_KEY="your-api-key"
 make test
 ```
+
+`make test` also runs the logging skill checks in `tests/skills` using Python 3's
+standard library. `make skill-test` builds the CLI and runs those checks alone,
+using disposable repositories and no TMDB requests. It verifies argument and
+environment forwarding, failure handling, and sequential offline adds followed
+by calculation/build while preserving cached metadata. User poster decisions
+and browser image/order QA remain part of the skill's logging workflow.
 
 ### Adding Integration Tests
 
