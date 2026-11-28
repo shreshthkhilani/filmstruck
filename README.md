@@ -301,6 +301,13 @@ See a fully populated example at [s4s-filmstruck](https://github.com/shreshthkhi
 
 ## Development
 
+For an agent-assisted logging workflow, use the reusable
+[Update Filmstruck Logs skill](.agents/skills/update-filmstruck-logs/SKILL.md).
+Its [setup guide](.agents/skills/update-filmstruck-logs/references/setup.md) covers
+installation, one or multiple site repositories, companion conventions, previews,
+and explicit commit/publishing preferences. Personal configuration stays local;
+the default workflow leaves validated changes uncommitted.
+
 See [CONTRIBUTING.md](CONTRIBUTING.md) for information on developing the CLI.
 
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for technical specification.

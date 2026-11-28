@@ -1,0 +1,11 @@
+#!/bin/sh
+# Inherit the caller's environment; never source a personal shell profile.
+set -eu
+
+cli=${FILMSTRUCK_BIN:-filmstruck}
+if ! command -v "$cli" >/dev/null 2>&1; then
+    printf '%s\n' 'Filmstruck executable not found. Set PATH or FILMSTRUCK_BIN to one executable.' >&2
+    exit 127
+fi
+
+exec "$cli" "$@"

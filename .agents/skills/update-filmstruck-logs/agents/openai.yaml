@@ -1,0 +1,4 @@
+interface:
+  display_name: "Update Filmstruck Logs"
+  short_description: "Review and update one or more Filmstruck logs"
+  default_prompt: "Use $update-filmstruck-logs to log these watches in my configured Filmstruck repositories and review poster choices with me."
